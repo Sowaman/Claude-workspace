@@ -122,4 +122,5 @@ def k5():
     gra(PRZOD@Tr(0,0,-150),0,TO+.1+4*14.03,TO,14,171.5,135,120,mat("ps"),4)
     zdjecie("krok5_gry",(c,-.2,c-.1),(4.5,-9.5,c+1.6),55,PODL)
 R=dict(r01=r01,r02=r02,r03=r03,r04=r04,k1=k1,k2=k2,k3=k3,k4=k4,k5=k5)
-for n in sys.argv[1:] or R: scena(); R[n]()
+if __name__ == "__main__":
+    for n in sys.argv[1:] or R: scena(); R[n]()

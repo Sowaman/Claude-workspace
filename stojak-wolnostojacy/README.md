@@ -1,6 +1,6 @@
 # Wiatrak wolnostojący: stojak na gry
 
-![Na szafce](rendery/01_na_szafce.jpg)
+![W pokoju gracza, wizualizacja](rendery/pokoj_1_wieczor.jpg)
 
 Stojak na płyty z grami, który stoi sam na biurku, komodzie albo szafce RTV. Składa się bez śrub i kleju.
 Cztery identyczne moduły spinają zamki i środkowy klucz, a nóżki odchylają całość o 5° do tyłu.
@@ -11,6 +11,12 @@ Cztery identyczne moduły spinają zamki i środkowy klucz, a nóżki odchylają
 | Wymiary | ok. 343 szer. × 360 wys. × 183 gł. mm, z nóżkami |
 | Komora | 173 × 156 mm |
 | Nie pasuje do | pudełek 190 mm (PS2, Xbox 360, Wii, DVD) |
+
+![Zbliżenie](rendery/pokoj_2_zblizenie.jpg)
+
+![Biała wersja za dnia](rendery/pokoj_3_dzien.jpg)
+
+To wizualizacje, nie zdjęcia. Tytuły i grafiki gier są zmyślone.
 
 ![Z boku](rendery/03_bok.jpg)
 
